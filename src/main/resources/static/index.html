@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STITCH NEXUS — Garment Manufacturing &amp; AI-Ready ERP</title>
+    <!-- Bootstrap 5 & Chart.js CDN (with full offline CSS & Canvas Chart fallback built-in) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="/css/stitch-nexus.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <script src="/js/chart-fallback.js"></script>
+</head>
+<body>
+<div class="erp-shell">
+    <!-- Deep Navy Sidebar (27 Modules) -->
+    <aside class="erp-sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <div class="brand-badge">SN</div>
+            <div>
+                <div class="brand-title">STITCH NEXUS</div>
+                <div class="brand-sub">Garment &amp; AI-Ready ERP</div>
+            </div>
+        </div>
+        <div class="sidebar-search">
+            <input type="text" id="navSearch" placeholder="Filter 27 modules..." oninput="filterNav(this.value)">
+        </div>
+        <nav class="sidebar-nav" id="sidebarNav"></nav>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="erp-main">
+        <header class="erp-topbar">
+            <div class="topbar-left">
+                <button class="btn-icon" onclick="toggleSidebar()" title="Toggle Menu">&#9776;</button>
+                <div>
+                    <h1 class="page-title" id="pageTitle">Factory Dashboard</h1>
+                    <div class="page-subtitle" id="pageSubtitle">Real-time operational intelligence from permanent local Excel storage</div>
+                </div>
+            </div>
+            <div class="topbar-right">
+                <span class="badge-demo" title="Sample records clearly marked DEMO">LOCALHOST:8080 &bull; EXCEL STORAGE</span>
+                <div class="user-pill" id="userPill" onclick="openLoginModal()">
+                    <span class="user-dot"></span>
+                    <span id="currentUserLabel">Super Administrator</span>
+                </div>
+                <button class="btn-erp btn-erp-amber" onclick="quickBackup()">Backup Now</button>
+            </div>
+        </header>
+
+        <main class="erp-content" id="mainContent">
+            <div class="loading-box">Initializing STITCH NEXUS ERP...</div>
+        </main>
+    </div>
+</div>
+
+<!-- Generic Modal for Forms, Salary Slips & Login -->
+<div class="erp-modal-backdrop" id="erpModalBackdrop" style="display:none;">
+    <div class="erp-modal" id="erpModal">
+        <div class="erp-modal-header">
+            <h3 id="erpModalTitle">Modal</h3>
+            <button class="btn-close-x" onclick="closeModal()">&times;</button>
+        </div>
+        <div class="erp-modal-body" id="erpModalBody"></div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>
